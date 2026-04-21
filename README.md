@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <a href="https://your-live-site-link.com">
+  <a href="https://nabdip-dev.github.io/nexus/">
     <img src="https://img.shields.io/badge/🚀%20LIVE%20DEMO-VISIT%20NOW-1e90ff?style=for-the-badge&logo=google-chrome&logoColor=white">
   </a>
   <img src="https://img.shields.io/badge/STATUS-ACTIVE-success?style=for-the-badge">
