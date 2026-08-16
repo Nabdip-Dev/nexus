@@ -4,7 +4,7 @@
 
 <p align="center">
   <b>⚡ A Modern, Fast & Responsive News Experience</b><br/>
-  Built for real-time updates, clean UI, and global news delivery 
+  Built for real-time updates, clean UI, and global news delivery .
 </p>
 
 <p align="center">
